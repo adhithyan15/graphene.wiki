@@ -12,3 +12,6 @@ The main goals of the project are
 * Support all data types in Graph nodes.
 * Support both directed and undirected graphs.
 * Visual output through GraphViz or in future Latex through Tikz.  
+
+## Graph Storage and Algorithms Language Choice
+As previously mentioned, this is going to be a Ruby library. But I evaluated a number of options to see if the graphs can be stored and manipulated very efficiently in other languages like Rust. But I have decided against that as the support for any arbitrary objects in Nodes need to be given up to achieve that. More over, the current state of documentation for the foreign function interface (ffi) in those languages is really bad. So this decision will be revisited sometime later to see if any major rewrites to this library are necessary.  
