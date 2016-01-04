@@ -22,3 +22,12 @@ This library will be designed and implemented following strict OOP principles. A
 * Graph - Main Class
 * UndirectedGraph - Sub Class of Graph - Specialized for Undirected Graphs
 * DirectedGraph - Sub Class of Graph - Specialized for Directed Graphs
+
+### Graph
+Graph is a major placeholder class provided by the Graphene library. It wasn't designed to be used on its own as it doesn't implement several important methods like `graph.bfs` and `graph.dfs`. The **UndirectedGraph** and **DirectedGraph** classes replace the placeholders in Graph with real BFS and DFS implementation and also implement other 
+algorithms. But Graph class does play an important role in providing the feature set for the library. I expect to implement the following methods for the library. 
+
+* **add_node** - Add a new node to the Graph. One important restriction that is placed on this method is that all the Graph nodes must have unique keys. 
+* **directed?** - Placeholder method
+* **length** - Placeholder method for determining the number of nodes in the Graph
+* **
