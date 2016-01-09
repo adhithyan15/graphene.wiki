@@ -20,14 +20,16 @@ As previously mentioned, this is going to be a Ruby library. But I evaluated a n
 This library will be designed and implemented following strict OOP principles. All the classes in the library will be enclosed in a module called **Graphenelib**. The following are the list of classes that are going to be implemented. Detailed design docs for each class is provided below. 
 
 * Graph - Main Class
-* UndirectedGraph - Sub Class of Graph - Specialized for Undirected Graphs
-* DirectedGraph - Sub Class of Graph - Specialized for Directed Graphs
+* UnDirectedGraph - Sub Class of Graph - Specialized for UnDirected Graphs
+* OrderedUnDirectedGraph - Sub Class of UnDirectedGraph - If you worry about ordering of nodes, then use this class instead of the regular UnDirectedGraph. 
+* DirectedGraph - Sub Class of Graph - Specialized for Directed Graphs. 
+* OrderedDirectedGraph - Sub Class of DirectedGraph - If you worry about ordering of nodes, then use this class instead of the regular DirectedGraph.
 
 ### Graph
 Graph is a major placeholder class provided by the Graphene library. It wasn't designed to be used on its own as it doesn't implement several important methods like `graph.bfs` and `graph.dfs`. The **UndirectedGraph** and **DirectedGraph** classes replace the placeholders in Graph with real BFS and DFS implementation and also implement other 
-algorithms. But Graph class does play an important role in providing the feature set for the library. I expect to implement the following methods for the library. 
+algorithms. But Graph class does play an important role in providing the feature set for the library. The following placeholder instance methods have been implemented in the Graph class. 
 
 * **add_node** - Add a new node to the Graph. One important restriction that is placed on this method is that all the Graph nodes must have unique keys. 
 * **directed?** - Placeholder method
 * **length** - Placeholder method for determining the number of nodes in the Graph
-* **
+* **visual_output** - Placeholder method for producing a visual output of the Graph. The output will be done through Graphviz. 
