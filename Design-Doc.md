@@ -27,8 +27,9 @@ This library will be designed and implemented following strict OOP principles. A
 
 ### Graph
 Graph is a major placeholder class provided by the Graphene library. It wasn't designed to be used on its own as it doesn't implement several important methods like `graph.bfs` and `graph.dfs`. The **UndirectedGraph** and **DirectedGraph** classes replace the placeholders in Graph with real BFS and DFS implementation and also implement other 
-algorithms. But Graph class does play an important role in providing the feature set for the library. The following placeholder instance methods have been implemented in the Graph class. 
+algorithms. But Graph class does play an important role in providing the feature set for the library. Graph class allows you to add nodes and edges to the Graph. You can also store arbitrary key value pairs on the Graph level. The following placeholder instance methods have been implemented in the Graph class. 
 
+* **add_data** - Add arbitrary key value pairs to the Graph. 
 * **add_node** - Add a new node to the Graph. One important restriction that is placed on this method is that all the Graph nodes must have unique keys. 
 * **directed?** - Placeholder method
 * **length** - Placeholder method for determining the number of nodes in the Graph
