@@ -6,7 +6,7 @@ Graphene is a graph data structure and algorithms library for Ruby. It allows yo
 ## Goals
 The main goals of the project are
 
-* Create a dependency/compilation free Graph library in Ruby
+* Create a dependency/compilation free Graph library in Ruby.
 * Built in common Graph operations and algorithms. 
 * High algorithmic and storage efficiency.
 * Support all data types in Graph nodes.
